@@ -1,0 +1,92 @@
+// Strong branding overrides to enforce dark theme
+:root {
+  --bg: #171717;
+  --card: #212121;
+  --field: #3a3a3a;
+  --accent: #2a2a2a;
+  --text: #e0e0e0;
+  --text-strong: #ffffff;
+}
+
+/* Force the app background and main containers */
+html, body, .swagger-ui {
+  background: var(--bg) !important;
+  color: var(--text) !important;
+}
+
+/* Topbar overrides */
+.swagger-ui .topbar {
+  background: var(--bg) !important;
+  color: var(--text-strong) !important;
+}
+
+/* Make the topbar links and buttons visible */
+.swagger-ui .topbar a,
+.swagger-ui .topbar .download-url-button,
+.swagger-ui .topbar .link {
+  color: var(--text-strong) !important;
+}
+
+/* Cards / opblocks */
+.opblock, .opblock-section, .scheme-container, .servers {
+  background: var(--card) !important;
+  border-color: var(--accent) !important;
+  color: var(--text) !important;
+}
+
+/* Method badges should keep visibility */
+.opblock-summary-method {
+  color: var(--text-strong) !important;
+}
+
+/* Inputs and selects */
+input, select, textarea, .parameter__text input {
+  background: var(--field) !important;
+  border-color: var(--accent) !important;
+  color: var(--text) !important;
+}
+
+/* Code blocks and preformatted */
+.opblock-body pre, pre, code, .microlight {
+  background: #0f0f0f !important;
+  color: var(--text) !important;
+}
+
+/* Modal dialogs */
+.dialog-ux-modal, .dialog-ux-modal * {
+  background: var(--card) !important;
+  color: var(--text) !important;
+}
+
+/* Ensure links are visible */
+a, .info a {
+  color: #61affe !important; /* keep GET-blue for visibility */
+}
+
+/* Footer and page background */
+.swagger-ui .info, .swagger-ui .wrapper, .swagger-ui .content, .information-container, .swagger-ui .topbar .download-url-wrapper {
+  background: var(--card) !important;
+  color: var(--text) !important;
+}
+
+/* Fix any remaining white panels */
+.swagger-ui .info .base-url, .swagger-ui .info .description, .swagger-ui .info .title {
+  color: var(--text) !important;
+}
+
+/* Ensure the schemes bar is dark */
+.schemes, .schemes .scheme-container {
+  background: var(--card) !important;
+  color: var(--text) !important;
+  border-color: var(--accent) !important;
+}
+
+/* Ensure form labels and small text are visible */
+.parameter__name, .parameter__type, .opblock-summary-description, .opblock-summary-path {
+  color: var(--text) !important;
+}
+
+/* Force high contrast for headers */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-strong) !important;
+}
